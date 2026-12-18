@@ -124,13 +124,15 @@ while i<fibo:
 # Demana a l'usuari que provi d'endevinar-lo i continua demanant números amb un bucle while
 # fins que l'encerti.
 # Després de cada intent incorrecte, indica si el número secret és més gran o més petit.
-num=7
-adi=int(input("\nintrodueix un numero enter"))
-while adi!=num:
-    if adi<num:
-        print("el numero secret es mes gran")
-        adi=int(input("\nintrodueix un numero enter"))
-    elif adi>num:
-        print("el numero secret es mes petit")
-        adi=int(input("\nintrodueix un numero enter"))
-print("has endivinat el numero!")
+num_secret = 7
+intent = int(input("Introdueix un número enter: "))
+
+while intent != num_secret:
+    if intent < num_secret:
+        print("El número secret és més gran")
+    else:
+        print("El número secret és més petit")
+
+    intent = int(input("Torna-ho a provar: "))
+
+print("Has endevinat el número!")

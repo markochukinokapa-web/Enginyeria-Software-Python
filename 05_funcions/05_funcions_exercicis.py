@@ -20,6 +20,7 @@ def es_parell(numero):
 # Exercici 3: Mitjana d'una llista
 # Crea una funció mitjana(numeros) que rebi una llista de números i en retorni la mitjana.
 # Fes servir un bucle for.
+def
 
 # Exercici 4: Suma amb *args
 # Crea una funció sumar_tot(*args) que retorni la suma de tots els números rebuts.
