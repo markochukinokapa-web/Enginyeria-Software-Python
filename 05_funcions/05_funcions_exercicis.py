@@ -20,11 +20,24 @@ def es_parell(numero):
 # Exercici 3: Mitjana d'una llista
 # Crea una funció mitjana(numeros) que rebi una llista de números i en retorni la mitjana.
 # Fes servir un bucle for.
-def
+def restar(a, b):
+    """Resta dos números i retorna el resultat"""
+    return a - b
+
+print(restar.__doc__)
+help(restar)
 
 # Exercici 4: Suma amb *args
 # Crea una funció sumar_tot(*args) que retorni la suma de tots els números rebuts.
 # Prova-la amb 2, 5 i 10 arguments.
+def sumar_tot(*args):
+    suma=0
+    for numero in args:
+        suma+= numero
+    return suma
+print (sumar_tot(1,2,3,4,5))
+print(sumar_tot(1,4,2,3,2,1,5,2,1,10))
+print(sumar_tot(1,2))
 
 # Exercici 5: Taula de multiplicar
 # Crea una funció taula_multiplicar(numero, limit=10) que imprimeixi la taula de multiplicar
